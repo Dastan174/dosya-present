@@ -83,7 +83,7 @@ const page = () => {
           </div>
           <Slider />
           <OpenChat />
-          <div className={styles.img1}>
+          <div className={styles.img2}>
             <Image src="/images/four.webp" fill alt="open" loading="lazy" />
           </div>
           <Baloons />
