@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import ChatAnswer from "../../modals/ChatAnswer";
+import ChatAnswer from "../../modals/chatAnswer/ChatAnswer";
 
 export default function LastChat() {
   const [chatVisible, setChatVisible] = useState(false);

@@ -5,7 +5,8 @@ import "./typewritter.scss";
 
 function TypingFeather() {
   const fullText =
-    "Ты — моя личная вселенная, вокруг которой вращаются все мои мысли и мечты. В твоих глазах я нашел бесконечность, а в твоей улыбке — свой вечный источник света.";
+    "Ты — моя вселенная, и каждый Новый год я хочу начинать с тобой, чтобы вместе воплощать все наши мечты.";
+
   const [displayedText, setDisplayedText] = useState("");
   const [currentIndex, setCurrentIndex] = useState(0);
   const cursorRef = useRef(null);

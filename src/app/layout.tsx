@@ -1,5 +1,11 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import {
+  Geist,
+  Geist_Mono,
+  Inter,
+  Marck_Script,
+  Playfair_Display,
+} from "next/font/google";
 import "./globals.css";
 import HeartEffect from "../shared/heartRain/HeartRain";
 import Heart from "../shared/heart/Heart";
@@ -8,7 +14,17 @@ const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
-
+const inter = Inter({
+  subsets: ["latin", "cyrillic"],
+});
+const playfair = Playfair_Display({
+  subsets: ["latin", "cyrillic"],
+  weight: ["400", "500", "600"],
+});
+const marck = Marck_Script({
+  subsets: ["latin", "cyrillic"],
+  weight: "400",
+});
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
@@ -27,7 +43,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${inter.className} ${marck.className} ${playfair.className} antialiased`}
       >
         <HeartEffect />
         <Heart />

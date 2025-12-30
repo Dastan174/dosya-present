@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import "./openChat.scss";
-import Chat from "../../modals/Chat";
+import Chat from "../../modals/chat/Chat";
 
 export default function OpenChat() {
   const [chatVisible, setChatVisible] = useState(false);

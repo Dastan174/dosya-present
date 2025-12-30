@@ -4,6 +4,11 @@ import styles from "./page.module.css";
 import React, { useEffect, useRef, useState } from "react";
 import PhotoReveal from "../components/photoReveal/PhotoReveal";
 import TypingFeather from "../components/typewritter/Typewritter";
+import Slider from "../components/slider/Slider";
+import OpenChat from "../components/openChat/OpenChat";
+import LastChat from "../components/lastChat/LastChat";
+import VideoDos from "../components/videoDos/VideoDos";
+import Baloons from "../components/baloons/Baloons";
 
 const page = () => {
   const audioRef = useRef<HTMLAudioElement | null>(null);
@@ -69,10 +74,27 @@ const page = () => {
       >
         <Image priority src="/images/start.webp" fill alt="open" />
       </div>
-      <PhotoReveal />
       {showRest && (
         <>
           <TypingFeather />
+          <PhotoReveal />
+          <div className={styles.img1}>
+            <Image src="/images/love.webp" fill alt="open" loading="lazy" />
+          </div>
+          <Slider />
+          <OpenChat />
+          <div className={styles.img1}>
+            <Image src="/images/four.webp" fill alt="open" loading="lazy" />
+          </div>
+          <Baloons />
+          <VideoDos />
+          <div className={styles.img1}>
+            <Image src="/images/six.webp" fill alt="open" loading="lazy" />
+          </div>
+          <LastChat />
+          <div className={styles.img1}>
+            <Image src="/images/trip.webp" fill alt="open" loading="lazy" />
+          </div>
         </>
       )}
     </div>
